@@ -1,0 +1,68 @@
+═══════════════════════════════════════════════════════════════════
+  Skill Forge v1.0.0 - 独立分享包
+  无需注册，无需联网，完全免费
+═══════════════════════════════════════════════════════════════════
+
+【快速开始】
+
+1. 确保 Python 3.7+ 已安装
+   在命令行输入：python --version
+
+2. 打开命令行/终端，进入本目录
+
+3. 运行示例：
+   python skill_forge_release.py
+
+【使用代码】
+
+from skill_forge_release import SafeSkillForge
+
+forge = SafeSkillForge(workspace="my_skills", safe_mode=True)
+
+result = forge.forge_skill(
+    name="my_skill",
+    description="我的技能",
+    category="utility"
+)
+
+print(f"创建成功: {result['path']}")
+
+【文件说明】
+
+核心文件：
+  skill_forge_release.py  ← 主程序（使用这个）
+  safe_forge_v3.py        ← 安全验证器
+  __init__.py             ← 包初始化
+
+文档：
+  README_FIRST.html       ← 先看这个！
+  README.md               ← 完整文档
+  SECURITY_CHECKLIST.md   ← 安全清单
+  CONTRIBUTING.md         ← 贡献指南
+  LICENSE                 ← MIT 许可证
+
+【安全提醒】
+
+⚠️ 生成的技能会创建在指定工作区内
+⚠️ 请审查所有生成的代码
+⚠️ 建议在隔离环境中运行
+⚠️ 不要以管理员权限运行
+
+【分享方式】
+
+你可以：
+✅ 发送给朋友/同事
+✅ 上传到网盘
+✅ 在论坛分享
+✅ 发邮件
+✅ 用 U 盘拷贝
+
+无需任何注册或账号！
+
+【许可证】
+
+MIT License - 可以自由使用、修改、分发
+
+═══════════════════════════════════════════════════════════════════
+版本: 1.0.0-release | 日期: 2026-03-03 | 作者: Claude
+═══════════════════════════════════════════════════════════════════

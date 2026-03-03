@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Forge v1.0.0 - 安装指南</title>
+    <style>
+        body { font-family: 'Microsoft YaHei', Arial, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        .warning { background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0; }
+        .success { background: #d4edda; border-left: 4px solid #28a745; padding: 15px; margin: 20px 0; }
+        .info { background: #d1ecf1; border-left: 4px solid #17a2b8; padding: 15px; margin: 20px 0; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #2c3e50; color: #ecf0f1; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        pre code { background: transparent; padding: 0; }
+        .step { counter-increment: step; }
+        .step::before { content: counter(step) ". "; font-weight: bold; color: #3498db; }
+        ol.steps { counter-reset: step; }
+        ol.steps li { margin: 15px 0; }
+        .btn { display: inline-block; padding: 12px 24px; background: #3498db; color: white; text-decoration: none; border-radius: 5px; margin: 10px 5px; }
+        .btn:hover { background: #2980b9; }
+        .btn-secondary { background: #95a5a6; }
+        .btn-secondary:hover { background: #7f8c8d; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Skill Forge v1.0.0</h1>
+        <p class="success"><strong>✅ 可以安全使用</strong> | <strong>✅ 无需注册</strong> | <strong>✅ 完全免费</strong></p>
+
+        <h2>这是什么？</h2>
+        <p>Skill Forge 是一个<strong>元技能</strong>：它可以创建、改进、测试其他技能模块。</p>
+        <ul>
+            <li>✅ 创建新技能模板</li>
+            <li>✅ 自动生成测试代码</li>
+            <li>✅ 安全验证（路径、命令注入）</li>
+            <li>✅ 加密历史记录</li>
+            <li>✅ 跨平台兼容</li>
+        </ul>
+
+        <h2>快速开始</h2>
+        <div class="info">
+            <strong>要求：</strong>Python 3.7 或更高版本
+        </div>
+
+        <ol class="steps">
+            <li>解压此文件夹到任意位置</li>
+            <li>打开命令行/终端，进入解压目录</li>
+            <li>运行以下命令：
+                <pre>python skill_forge_release.py</pre>
+            </li>
+        </ol>
+
+        <h2>使用示例</h2>
+        <pre>from skill_forge_release import SafeSkillForge
+
+# 创建技能工厂
+forge = SafeSkillForge(
+    workspace="my_skills",
+    safe_mode=True
+)
+
+# 创建一个新技能
+result = forge.forge_skill(
+    name="my_awesome_skill",
+    description="我的第一个技能",
+    category="utility"
+)
+
+if result["success"]:
+    print(f"创建成功！位置：{result['path']}")</pre>
+
+        <h2>安全说明</h2>
+        <div class="warning">
+            <strong>⚠️ 重要安全提醒：</strong>
+            <ul>
+                <li>生成的技能会创建在指定工作区内</li>
+                <li>请审查所有生成的代码</li>
+                <li>建议在隔离环境中运行</li>
+                <li>不要以管理员权限运行</li>
+            </ul>
+        </div>
+
+        <h2>文件说明</h2>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background: #ecf0f1;">
+                <th style="padding: 10px; text-align: left;">文件</th>
+                <th style="padding: 10px; text-align: left;">说明</th>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">skill_forge_release.py</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">主程序（使用这个）</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">safe_forge_v3.py</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">安全验证器</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">README.md</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">完整文档</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">SECURITY_CHECKLIST.md</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">安全检查清单</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">LICENSE</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">MIT 许可证</td>
+            </tr>
+        </table>
+
+        <h2>获取帮助</h2>
+        <ul>
+            <li>📖 阅读 <code>README.md</code> 了解详细用法</li>
+            <li>🔒 阅读 <code>SECURITY_CHECKLIST.md</code> 了解安全信息</li>
+            <li>📝 阅读 <code>CONTRIBUTING.md</code> 了解如何贡献</li>
+        </ul>
+
+        <h2>许可证</h2>
+        <p>MIT License - 你可以自由使用、修改、分发此软件（包括商业用途）。</p>
+
+        <div class="info" style="margin-top: 30px;">
+            <strong>版本：</strong> 1.0.0-release<br>
+            <strong>日期：</strong> 2026-03-03<br>
+            <strong>作者：</strong> Claude
+        </div>
+    </div>
+</body>
+</html>

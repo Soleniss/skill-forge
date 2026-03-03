@@ -1,0 +1,25 @@
+{
+  "workspace": "skills",
+  "template_dir": "scripts/skill_templates",
+  "history_file": "forge_history.json",
+
+  "默认配置说明": {
+    "workspace": "技能目录，相对于项目根目录或绝对路径",
+    "template_dir": "模板目录",
+    "history_file": "历史记录文件名"
+  },
+
+  "评估标准": {
+    "代码质量权重": 1.0,
+    "功能完整性权重": 1.0,
+    "性能权重": 1.0,
+    "易用性权重": 1.0,
+    "文档完整性权重": 1.0
+  },
+
+  "文件模板": {
+    "python_shebang": "#!/usr/bin/env python3",
+    "encoding": "utf-8",
+    "author": "Claude"
+  }
+}
